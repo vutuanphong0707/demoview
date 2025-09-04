@@ -1,0 +1,11 @@
+﻿@model List<string>
+
+<div class="product-list">
+    @foreach (var item in Model)
+    {
+        <div class="product">
+            <img src="~/images/hot.png" alt="Hot" />
+            <p>@item</p>
+        </div>
+    }
+</div>
